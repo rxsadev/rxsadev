@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**rxsadev/rxsadev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hey, I'm Rxsadev 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Roblox Game Developer
+  <br>
+  Exploring, learning, and building virtual worlds.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About Me
+- 🎮 Interested in Roblox game development
+- 💻 Learning Lua / Luau scripting
+- 🛠️ Exploring Roblox Studio
+- 🌱 Always learning something new
+
+### Tools & Technologies
+- Roblox Studio
+- Lua / Luau
+- Git & GitHub
+- Termux
+- Python
+  
+### Current Focus
+Building games, experimenting with scripts,
+and exploring new ideas.
+
+---
+
+<p align="center">
+  <i>Build • Learn • Create</i>
+</p>
