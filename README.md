@@ -62,3 +62,15 @@ I'm interested in creating games and exploring the world of Roblox development.
 *One project at a time.*
 
 </div>
+
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+![Snake Animation](https://raw.githubusercontent.com/rxsadev/rxsadev/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
