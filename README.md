@@ -3,9 +3,9 @@
 
 # 👾 Hey, I'm rxsadev
 
-### Roblox Game Developer
+### Roblox Game Developer | Cyber Security Enthusiast
 
-*Building • Learning • Creating*
+*Building • Learning • Exploring*
 
 [![Roblox](https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white)](https://www.roblox.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rxsadev)
@@ -18,13 +18,13 @@
 
 Hi! I'm **rxsadev**.
 
-I'm interested in creating games and exploring the world of Roblox development.
+Interested in technology, game development, and digital security.
 
 - 🎮 Roblox Game Development
 - 💻 Lua / Luau scripting
-- 🗺️ Map building & environment design
-- 🎨 Game design and creativity
-- 🌱 Always learning something new
+- 🗺️ Map Building & Game Design
+- 🔐 Cyber Security & Digital Security
+- 🌱 Exploring and learning new technologies
 
 ---
 
@@ -35,31 +35,42 @@ I'm interested in creating games and exploring the world of Roblox development.
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white"/>
   <img src="https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=roblox&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cyber%20Security-181717?style=flat-square&logo=linux&logoColor=white"/>
 </p>
 
 ---
 
-## 🎮 What I'm Working On
+## 🎯 Interests
 
-- Exploring Roblox Studio
-- Practicing Lua / Luau scripting
-- Creating maps and environments
-- Experimenting with game mechanics
-- Developing new game ideas
+- Roblox Studio & Game Development
+- Lua / Luau Programming
+- Map Building & Environment Design
+- Cyber Security Fundamentals
+- Digital Privacy & Online Security
+- Exploring Technology
+
+---
+
+## 🚀 Currently Exploring
+
+- Creating Roblox game systems
+- Improving scripting knowledge
+- Learning about digital security
+- Understanding how technology works
 
 ---
 
 ## 📂 Featured Projects
 
-*Projects will be added here as I build and improve.*
+*Projects will be added as I continue learning and building.*
 
 ---
 
 <div align="center">
 
-### `BUILD • LEARN • CREATE`
+### `BUILD • LEARN • EXPLORE`
 
-*One project at a time.*
+*Curiosity leads to discovery.*
 
 </div>
 
